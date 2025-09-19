@@ -1,61 +1,18 @@
-# Vazirmatn Font فونت وزیرمتن
+# 💫 About Me:
+### Hi there 👋<br><br>🔭 I’m currently working on cool AI projects mixing deep learning, NLP, and creative web apps.  <br>👯 I’m looking to collaborate on open-source AI tools and innovative research ideas.  <br>🤝 I’m looking for help with scaling ML systems and exploring new reinforcement learning tricks.  <br>🌱 I’m currently learning advanced web development and 3D interactive design.  <br>💬 Ask me about machine learning, data science, and building end-to-end AI solutions.  <br>⚡ Fun fact: I enjoy turning research ideas into fun prototypes that feel like sci-fi.  <br>
 
-Vazirmatn is a Persian/Arabic font project that started in 2015 under the name of Vazir with the idea of a new simple and legible typeface suitable for web pages and applications. Design and development have taken a long way but I hope the results are worth it. Thanks to DejaVu Sans font (v2.35) published in public domain there was a free software base to start the Vazir project. Although Vazir was completely different in typeface, still the original software was common. The design is done in Fontforge. For Latin glyphs, Vazirmatn is combined with Roboto font by a build script, however there is also a version without Latin glyphs (Non-Latin). ([More info](https://rastikerdar.github.io/vazirmatn/fa/docs))
 
-- [Website](https://rastikerdar.github.io/vazirmatn)
-- [Docs](https://rastikerdar.github.io/vazirmatn/fa/docs)
-- [Test the font](https://rastikerdar.github.io/vazirmatn/fa/lab)
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=ArashZarrabi3551&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=ArashZarrabi3551&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ArashZarrabi3551&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## Install
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### Download
+---
+[![](https://visitcount.itsvg.in/api?id=ArashZarrabi3551&icon=0&color=0)](https://visitcount.itsvg.in)
 
-Grab the [latest release](https://github.com/rastikerdar/vazirmatn/releases/latest) zip package.
-
-TTF files are in folder `fonts/ttf`. There is also a rounded dots version in folder `Round-Dots/`.
-
-### [npm](https://www.npmjs.com/package/vazirmatn)
-
-```
-npm install vazirmatn
-```
-or
-```
-yarn add vazirmatn
-```
-
-### CDN
-
-```html
-<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
-```
-
-`*-font-face.css` for other versions are in `misc` and `Round-Dots` folders.
-
-```css
-body {
-    font-family: Vazirmatn, sans-serif;
-}
-```
-
-### Arch Linux ([AUR](https://aur.archlinux.org/packages/vazirmatn-fonts))
-```
-yay -S vazirmatn-fonts
-```
-
-## Build
-
-All weights other than Thin, Regular and Black are generated by interpolation method by [fontmake](https://github.com/googlefonts/fontmake) library. See [README.md](/scripts/README.md) in `scripts/`. All build steps (generating files) are done by scripts.
-
-## Thank you
-
-- [fontforge](https://fontforge.org/)
-- [fontmake](https://github.com/googlefonts/fontmake)
-- [fonttools](https://github.com/fonttools/fonttools)
-- [DejaVu Fonts v2.35](https://dejavu-fonts.github.io) (used for the first version)
-
-## License
-This Font Software is licensed under the SIL Open Font License, Version 1.1. See [OFL.txt](OFL.txt).
-
-## Authors
-See [AUTHORS.txt](AUTHORS.txt).
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
